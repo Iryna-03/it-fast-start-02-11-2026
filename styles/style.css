@@ -3,3 +3,154 @@
     padding: 0;
     box-sizing: border-box
 }
+
+body {
+  font-family: 'Roboto', Arial, sans-serif;
+  color: #000;
+  background: #eef0f2;
+}
+
+a { text-decoration: none; color: inherit; }
+
+.container {
+  width: 1110px;
+  max-width: 100%;
+  margin: 0 auto;
+}
+
+/* ---------- Hero ---------- */
+.hero {
+  height: 702px;
+  background: #eef0f2;
+  padding-top: 80px;
+}
+
+.nav {
+  display: flex;
+  gap: 40px;
+}
+.nav a {
+  font-size: 14px;
+  line-height: 15px;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+.nav a.active { color: #35557f; }
+
+.hero__text {
+  width: 541px;
+  margin-top: 173px;
+}
+.hero__text h1 {
+  font-size: 40px;
+  line-height: 47px;
+  font-weight: 500;
+  margin-bottom: 10px;
+}
+.hero__text p {
+  font-size: 14px;
+  line-height: 28px;
+  color: #555;
+  margin-bottom: 67px;
+}
+
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 226px;
+  height: 59px;
+  background: #35557f;
+  color: #fff;
+  font-size: 12px;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+/* ---------- About me ---------- */
+.about {
+  height: 328px;
+  background: #f8f8f8;
+  text-align: center;
+  padding-top: 90px;
+}
+.about h2 { font-size: 24px; font-weight: 500; margin-bottom: 20px; }
+.about p {
+  width: 540px;
+  margin: 0 auto;
+  font-size: 13px;
+  line-height: 1.6;
+  color: #555;
+}
+
+/* ---------- Stats ---------- */
+.stats {
+  height: 250px;
+  background: #35557f;
+  display: flex;
+  align-items: center;
+}
+.stats__row {
+  display: flex;
+  justify-content: space-between;
+}
+.stat {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  width: 141px;
+  height: 50px;
+  color: #fff;
+}
+.stat__icon {
+  width: 51px;
+  height: 50px;
+  background: url('images/icon.png') center / contain no-repeat;
+  flex-shrink: 0;
+}
+.stat > div { margin-left: 10px; }
+.stat b { display: block; font-size: 20px; font-weight: 500; line-height: 27px; }
+.stat small { font-size: 16px; line-height: 27px; }
+
+/* ---------- How do I work ---------- */
+.work {
+  background: #eef0f2;
+  text-align: center;
+  padding: 100px 0 93px;
+}
+.work h2 { font-size: 24px; font-weight: 500; margin-bottom: 20px; }
+.work p {
+  width: 540px;
+  margin: 0 auto 60px;
+  font-size: 13px;
+  line-height: 1.6;
+  color: #555;
+}
+
+.video {
+  position: relative;
+  height: 600px;
+  background: #1a1a1a url('images/video.jpg') center / cover no-repeat;
+}
+.video__play {
+  position: absolute;
+  top: 50%; left: 50%;
+  transform: translate(-50%, -50%);
+  width: 100px;
+  height: 100px;
+  border: none;
+  border-radius: 50%;
+  background: transparent; /* кнопка Play уже есть на картинке video.jpg */
+  cursor: pointer;
+}
+
+/* ---------- Footer ---------- */
+.footer {
+  height: 164px;
+  background: #35557f;
+  color: #fff;
+  display: flex;
+  align-items: center;
+}
+.footer b { display: block; font-size: 14px; font-weight: 500; margin-bottom: 6px; }
+.footer small { font-size: 10px; }
