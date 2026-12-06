@@ -3,3 +3,99 @@
     padding: 0;
     box-sizing: border-box
 }
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background: #eee;
+}
+
+.main-wrapper {
+  padding: 57px 25px 0;
+}
+
+.container {
+  position: relative;
+  height: 714px;
+  overflow: hidden;
+  background: linear-gradient(#d3e4ec, #fff 35%);
+  border-bottom: 14px solid #006400;
+}
+
+.sun {
+  position: absolute;
+  top: 600px;
+  left: 0;
+  width: 108px;
+  height: 108px;
+  border-radius: 50%;
+  background: #ffc75f;
+  box-shadow: 0 0 40px #ffc75f;
+}
+
+.cloud {
+  position: absolute;
+  left: -250px;
+  width: 216px;
+  height: 80px;
+  background: #a9d3e5;
+  border-radius: 40px;
+}
+
+.cloud::before,
+.cloud::after {
+  content: "";
+  position: absolute;
+  background: inherit;
+  border-radius: 50%;
+}
+
+.cloud::before {
+  top: -40px;
+  left: 27px;
+  width: 80px;
+  height: 80px;
+}
+
+.cloud::after {
+  top: -54px;
+  left: 81px;
+  width: 108px;
+  height: 108px;
+}
+
+.cloud_1 { top: 90px; }
+.cloud_2 { top: 230px; scale: 0.7; }
+.cloud_3 { top: 150px; scale: 0.5; }
+
+.mount {
+  position: absolute;
+  top: 450px;
+  right: 215px;
+  width: 112px;
+  height: 112px;
+  transform: rotate(45deg);
+  background: linear-gradient(135deg, #fff 0, #999 70px, #777 250px);
+}
+
+.mount::before,
+.mount::after {
+  content: "";
+  position: absolute;
+  width: 345px;
+  height: 345px;
+  background: inherit;
+}
+
+.mount::before {
+  top: 87px;
+  left: -47px;
+}
+
+.mount::after {
+  top: -27px;
+  left: 108px;
+}
