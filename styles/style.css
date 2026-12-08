@@ -18,11 +18,9 @@ a { text-decoration: none; color: inherit; }
   margin: 0 auto;
 }
 
-/* ---------- Hero ---------- */
 .hero {
-  height: 702px;
   background: #eef0f2;
-  padding-top: 80px;
+  padding: 80px 0 195px;
 }
 
 .nav {
@@ -59,7 +57,7 @@ a { text-decoration: none; color: inherit; }
   align-items: center;
   justify-content: center;
   width: 226px;
-  height: 59px;
+  padding: 22px 0;
   background: #35557f;
   color: #fff;
   font-size: 12px;
@@ -67,12 +65,10 @@ a { text-decoration: none; color: inherit; }
   letter-spacing: 1px;
 }
 
-/* ---------- About me ---------- */
 .about {
-  height: 328px;
   background: #f8f8f8;
   text-align: center;
-  padding-top: 90px;
+  padding: 90px 0 148px;
 }
 .about h2 { font-size: 24px; font-weight: 500; margin-bottom: 20px; }
 .about p {
@@ -83,12 +79,11 @@ a { text-decoration: none; color: inherit; }
   color: #555;
 }
 
-/* ---------- Stats ---------- */
 .stats {
-  height: 250px;
   background: #35557f;
   display: flex;
   align-items: center;
+  padding: 100px 0;
 }
 .stats__row {
   display: flex;
@@ -99,20 +94,18 @@ a { text-decoration: none; color: inherit; }
   align-items: center;
   gap: 10px;
   width: 141px;
-  height: 50px;
   color: #fff;
 }
 .stat__icon {
   width: 51px;
   height: 50px;
-  background: url('images/icon.png') center / contain no-repeat;
+  background: url('../images/icon.png') center / contain no-repeat;
   flex-shrink: 0;
 }
 .stat > div { margin-left: 10px; }
 .stat b { display: block; font-size: 20px; font-weight: 500; line-height: 27px; }
 .stat small { font-size: 16px; line-height: 27px; }
 
-/* ---------- How do I work ---------- */
 .work {
   background: #eef0f2;
   text-align: center;
@@ -129,8 +122,8 @@ a { text-decoration: none; color: inherit; }
 
 .video {
   position: relative;
-  height: 600px;
-  background: #1a1a1a url('images/video.jpg') center / cover no-repeat;
+  aspect-ratio: 1110 / 600;
+  background: #1a1a1a url('../images/video.jpg') center / cover no-repeat;
 }
 .video__play {
   position: absolute;
@@ -144,13 +137,12 @@ a { text-decoration: none; color: inherit; }
   cursor: pointer;
 }
 
-/* ---------- Footer ---------- */
 .footer {
-  height: 164px;
   background: #35557f;
   color: #fff;
   display: flex;
   align-items: center;
+  padding: 65px 0;
 }
 .footer b { display: block; font-size: 14px; font-weight: 500; margin-bottom: 6px; }
 .footer small { font-size: 10px; }
